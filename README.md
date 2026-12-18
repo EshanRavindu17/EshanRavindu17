@@ -1,22 +1,10 @@
-<div align="center">
+Building **backend systems** and **applied ML**.
 
-Eshan Ravindu
+- Former Software Engineering Intern at **Sysco LABS**
+- Working with **Java, Spring Boot, Microservices, Python, PyTorch, C++, React, MySQL, AWS**
+- Current work: **Audio Deepfake Detection** (Final Year Project) & **Merchant AI Gateway**
 
-Computer Science & Engineering Student · University of Moratuwa
-
-   
-
-</div>
-
-I'm a final-year CS & Engineering undergraduate (Minor in Mathematics) focused on backend systems and machine learning.
-
-Former Software Engineering Intern at Sysco LABS
-
-Building backend services with Java, Spring Boot, and Microservices
-
-Researching audio deepfake detection (Final Year Project) and AI systems
-
-Stack
+**Connect:** [LinkedIn](https://linkedin.com/in/eshan-ravindu-a56978299) · [Email](mailto:eshanravindu17@gmail.com) · [LeetCode](https://www.leetcode.com/eshan_22) · [HackerRank](https://www.hackerrank.com/eshan_ravindu)
 
 <br />
 
